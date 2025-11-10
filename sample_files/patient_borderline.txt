@@ -1,0 +1,74 @@
+PATIENT MEDICAL RECORD
+================================
+
+Patient: Lisa Thompson
+Age: 54 years
+Date of Birth: 1970-05-12
+Gender: Female
+
+VITAL SIGNS
+-----------
+Blood Pressure: 135/85 mmHg
+Heart Rate: 78 bpm
+Temperature: 98.6°F
+Respiratory Rate: 17 bpm
+Oxygen Saturation: 97%
+Weight: 75 kg
+Height: 170 cm
+
+MEDICATION COMPLIANCE
+---------------------
+Medication Adherence: 0.45
+Compliance: 45%
+
+SYMPTOM ASSESSMENT
+------------------
+Severity: 7
+Pain Level: 7
+Discomfort: High
+
+LABORATORY RESULTS
+------------------
+Glucose: 108 mg/dL
+Total Cholesterol: 235 mg/dL
+HDL Cholesterol: 48 mg/dL
+LDL Cholesterol: 165 mg/dL
+
+DIAGNOSIS
+---------
+Condition: Prehypertension with Metabolic Syndrome
+Status: Borderline
+
+CLINICAL NOTES
+--------------
+Patient with borderline elevated blood pressure and cholesterol.
+Family history of cardiovascular disease. Medication adherence 
+inconsistent. Reports occasional chest tightness and fatigue.
+Borderline elevated glucose suggests prediabetes. Symptoms 
+worsening over past few months. Patient concerned about progression.
+
+RISK FACTORS
+------------
+1. Family history of heart disease
+2. Borderline elevated vitals
+3. Inconsistent medication compliance
+4. Metabolic syndrome
+5. Age-related cardiovascular risk
+
+TREATMENT PLAN
+--------------
+1. Lifestyle modifications (diet, exercise)
+2. Low-dose antihypertensive trial
+3. Statin therapy initiation
+4. Improved medication compliance counseling
+5. Close monitoring every 2 weeks
+
+PROGNOSIS
+---------
+Guarded. At risk for progression to full hypertension 
+and cardiovascular disease. Depends on patient compliance 
+and lifestyle modifications. Close monitoring essential.
+
+Attending Physician: Dr. Sarah Chen
+Date: 2024-10-30
+

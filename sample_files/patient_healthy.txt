@@ -1,0 +1,58 @@
+PATIENT MEDICAL RECORD
+================================
+
+Patient: Jane Smith
+Age: 32 years
+Date of Birth: 1992-08-15
+Gender: Female
+
+VITAL SIGNS
+-----------
+Blood Pressure: 118/75 mmHg
+Heart Rate: 68 bpm
+Temperature: 98.4°F
+Respiratory Rate: 16 bpm
+Oxygen Saturation: 99%
+Weight: 62 kg
+Height: 165 cm
+
+MEDICATION COMPLIANCE
+---------------------
+Medication Adherence: 0.95
+Compliance: 95%
+
+SYMPTOM ASSESSMENT
+------------------
+Severity: 1
+Pain Level: 1
+Discomfort: Minimal
+
+LABORATORY RESULTS
+------------------
+Glucose: 85 mg/dL
+Total Cholesterol: 160 mg/dL
+HDL Cholesterol: 65 mg/dL
+LDL Cholesterol: 85 mg/dL
+
+DIAGNOSIS
+---------
+Condition: Annual Physical Exam
+Status: Healthy
+
+CLINICAL NOTES
+--------------
+Patient presents for routine annual physical. 
+All vitals within normal limits. Active lifestyle, 
+exercises regularly. No complaints. Excellent 
+medication compliance.
+
+PROGNOSIS
+---------
+Excellent. Continue current lifestyle.
+
+Attending Physician: Dr. Sarah Chen
+Date: 2024-10-30
+
+
+
+

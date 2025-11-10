@@ -1,0 +1,64 @@
+PATIENT MEDICAL RECORD
+================================
+
+Patient: Brian Castillo
+Age: 52 years
+Date of Birth: 1972-09-21
+Gender: Male
+
+VITAL SIGNS
+-----------
+Blood Pressure: 126/78 mmHg
+Heart Rate: 72 bpm
+Temperature: 98.2°F
+Respiratory Rate: 16 bpm
+Oxygen Saturation: 98%
+Weight: 88 kg
+Height: 178 cm
+
+MEDICATION COMPLIANCE
+---------------------
+Medication Adherence: 0.82
+Compliance: 82%
+
+SYMPTOM ASSESSMENT
+------------------
+Severity: 3
+Pain Level: 2
+Discomfort: Mild
+
+LABORATORY RESULTS
+------------------
+Glucose: 118 mg/dL
+Total Cholesterol: 192 mg/dL
+HDL Cholesterol: 46 mg/dL
+LDL Cholesterol: 118 mg/dL
+Triglycerides: 150 mg/dL
+
+DIAGNOSIS
+---------
+Condition: Type 2 Diabetes Mellitus (controlled)
+Primary Symptom: Occasional fatigue
+Status: Improving
+
+CLINICAL NOTES
+--------------
+Patient adheres to metformin regimen and low-carb diet.
+Reports consistent exercise three times weekly.
+No episodes of hypoglycemia. Foot exam normal.
+
+TREATMENT PLAN
+--------------
+1. Continue metformin 1000 mg twice daily.
+2. Encourage 150 minutes of moderate exercise per week.
+3. Schedule retinal exam in 3 months.
+
+FOLLOW-UP
+---------
+Next appointment scheduled for 3 months.
+Contact endocrinology if blood glucose exceeds 180 mg/dL consistently.
+
+Attending Physician: Dr. Michael Roberts
+Date: 2025-11-08
+
+

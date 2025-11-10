@@ -1,0 +1,64 @@
+PATIENT MEDICAL RECORD
+================================
+
+Patient: Olivia Chen
+Age: 47 years
+Date of Birth: 1977-02-11
+Gender: Female
+
+VITAL SIGNS
+-----------
+Blood Pressure: 138/88 mmHg
+Heart Rate: 74 bpm
+Temperature: 98.4°F
+Respiratory Rate: 17 bpm
+Oxygen Saturation: 97%
+Weight: 71 kg
+Height: 168 cm
+
+MEDICATION COMPLIANCE
+---------------------
+Medication Adherence: 0.68
+Compliance: 68%
+
+SYMPTOM ASSESSMENT
+------------------
+Severity: 5
+Pain Level: 3
+Discomfort: Moderate
+
+LABORATORY RESULTS
+------------------
+Glucose: 102 mg/dL
+Total Cholesterol: 205 mg/dL
+HDL Cholesterol: 45 mg/dL
+LDL Cholesterol: 130 mg/dL
+Triglycerides: 160 mg/dL
+
+DIAGNOSIS
+---------
+Condition: Borderline hypertension with intermittent headaches
+Primary Symptom: Occasional frontal headaches
+Status: Under observation
+
+CLINICAL NOTES
+--------------
+Home blood pressure logs show evening elevations.
+Patient admits to missing antihypertensive doses twice weekly.
+No visual disturbances or neurologic deficits observed.
+
+TREATMENT PLAN
+--------------
+1. Reinforce medication adherence and provide pill organizer.
+2. Initiate DASH diet counseling with nutritionist.
+3. Schedule ambulatory blood pressure monitoring in 4 weeks.
+
+FOLLOW-UP
+---------
+Next appointment scheduled for 1 month.
+Contact clinic if systolic pressure exceeds 150 mmHg.
+
+Attending Physician: Dr. Sarah Chen
+Date: 2025-11-08
+
+

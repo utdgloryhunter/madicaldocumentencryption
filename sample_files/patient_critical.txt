@@ -1,0 +1,89 @@
+PATIENT MEDICAL RECORD
+================================
+
+Patient: Thomas Anderson
+Age: 68 years
+Date of Birth: 1956-07-25
+Gender: Male
+
+VITAL SIGNS
+-----------
+Blood Pressure: 158/95 mmHg
+Heart Rate: 105 bpm
+Temperature: 101.2°F
+Respiratory Rate: 26 bpm
+Oxygen Saturation: 91%
+Weight: 88 kg
+Height: 180 cm
+
+MEDICATION COMPLIANCE
+---------------------
+Medication Adherence: 0.15
+Compliance: 15%
+
+SYMPTOM ASSESSMENT
+------------------
+Severity: 10
+Pain Level: 10
+Discomfort: Severe
+
+LABORATORY RESULTS
+------------------
+Glucose: 165 mg/dL
+Total Cholesterol: 295 mg/dL
+HDL Cholesterol: 32 mg/dL
+LDL Cholesterol: 220 mg/dL
+Creatinine: Elevated
+Troponin: Elevated
+
+DIAGNOSIS
+---------
+Condition: Acute Myocardial Infarction - NSTEMI
+Secondary: Severe Hypertension, Type 2 Diabetes
+Status: Critical
+
+CLINICAL NOTES
+--------------
+Patient brought in via ambulance with crushing chest pain.
+Radiates to left arm and jaw. Severe diaphoresis and nausea.
+Blood pressure dangerously elevated with hypertensive crisis.
+Oxygen saturation critically low. Troponin elevated indicating 
+myocardial damage. Medication non-compliance is significant 
+contributing factor. Patient admits to not taking medications 
+for months. EKG shows ST depression in multiple leads.
+
+EMERGENCY PROTOCOL
+------------------
+1. Code status activated
+2. Immediate coronary intervention preparation
+3. Dual antiplatelet loading
+4. IV antihypertensive drip
+5. Continuous cardiac monitoring
+6. Oxygen at 6L via nasal cannula
+7. Pain management protocol
+
+TREATMENT PLAN
+--------------
+1. Emergency cardiac catheterization STAT
+2. Aspirin 325mg immediate
+3. Clopidogrel 600mg loading dose
+4. Atorvastatin 80mg daily
+5. Metoprolol IV then transition to oral
+6. ACE inhibitor therapy
+7. Insulin sliding scale for glucose control
+
+PROGNOSIS
+---------
+CRITICAL. Immediate intervention required. 
+Prognosis dependent on rapid revascularization 
+and strict medication compliance. High risk 
+of further cardiovascular events.
+
+Attending Physician: Dr. Jennifer Lee
+Emergency Department: Level 1 Trauma Center
+Date: 2024-10-30
+Time: Immediate
+
+
+
+

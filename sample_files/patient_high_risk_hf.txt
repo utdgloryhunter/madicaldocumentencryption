@@ -1,0 +1,64 @@
+PATIENT MEDICAL RECORD
+================================
+
+Patient: George Whitman
+Age: 72 years
+Date of Birth: 1952-01-28
+Gender: Male
+
+VITAL SIGNS
+-----------
+Blood Pressure: 148/92 mmHg
+Heart Rate: 104 bpm
+Temperature: 99.1°F
+Respiratory Rate: 24 bpm
+Oxygen Saturation: 92%
+Weight: 96 kg
+Height: 170 cm
+
+MEDICATION COMPLIANCE
+---------------------
+Medication Adherence: 0.42
+Compliance: 42%
+
+SYMPTOM ASSESSMENT
+------------------
+Severity: 8
+Pain Level: 5
+Discomfort: High
+
+LABORATORY RESULTS
+------------------
+Glucose: 124 mg/dL
+Total Cholesterol: 232 mg/dL
+HDL Cholesterol: 36 mg/dL
+LDL Cholesterol: 148 mg/dL
+Triglycerides: 210 mg/dL
+
+DIAGNOSIS
+---------
+Condition: Chronic systolic heart failure with volume overload
+Primary Symptom: Orthopnea and lower extremity edema
+Status: Decompensating
+
+CLINICAL NOTES
+--------------
+Patient reports sleeping upright due to shortness of breath.
+1+ pitting edema up to knees, jugular venous distention noted.
+Ejection fraction last measured at 30%. Missed diuretic doses this week.
+
+TREATMENT PLAN
+--------------
+1. Administer IV furosemide 40 mg twice daily for 3 days.
+2. Reinforce sodium-restricted diet (2 grams/day).
+3. Schedule echocardiogram and cardiology consult within 1 week.
+
+FOLLOW-UP
+---------
+Daily telemonitoring of weight and symptoms.
+Return to ER if shortness of breath worsens or chest pain develops.
+
+Attending Physician: Dr. Aisha Rahman
+Date: 2025-11-08
+
+

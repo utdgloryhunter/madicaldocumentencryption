@@ -1,0 +1,64 @@
+PATIENT MEDICAL RECORD
+================================
+
+Patient: Patricia Young
+Age: 65 years
+Date of Birth: 1959-01-04
+Gender: Female
+
+VITAL SIGNS
+-----------
+Blood Pressure: 142/88 mmHg
+Heart Rate: 82 bpm
+Temperature: 98.5°F
+Respiratory Rate: 19 bpm
+Oxygen Saturation: 95%
+Weight: 76 kg
+Height: 163 cm
+
+MEDICATION COMPLIANCE
+---------------------
+Medication Adherence: 0.55
+Compliance: 55%
+
+SYMPTOM ASSESSMENT
+------------------
+Severity: 6
+Pain Level: 4
+Discomfort: Moderate
+
+LABORATORY RESULTS
+------------------
+Glucose: 108 mg/dL
+Total Cholesterol: 216 mg/dL
+HDL Cholesterol: 44 mg/dL
+LDL Cholesterol: 136 mg/dL
+Triglycerides: 172 mg/dL
+
+DIAGNOSIS
+---------
+Condition: Stage 3 chronic kidney disease due to longstanding hypertension
+Primary Symptom: Lower extremity swelling and fatigue
+Status: Stable but high risk
+
+CLINICAL NOTES
+--------------
+Serum creatinine 1.8 mg/dL, eGFR 38 mL/min/1.73m².
+Persistent proteinuria noted; patient inconsistent with ACE inhibitor.
+Advised low-sodium, renal-friendly diet; referral to nephrology pending.
+
+TREATMENT PLAN
+--------------
+1. Reinforce lisinopril 20 mg daily; consider once-daily reminder calls.
+2. Start sodium bicarbonate 650 mg twice daily for metabolic acidosis.
+3. Schedule nephrology consultation within 3 weeks.
+
+FOLLOW-UP
+---------
+Next appointment scheduled for 4 weeks.
+Call clinic for sudden weight gain >2 kg in 48 hours or decreased urine output.
+
+Attending Physician: Dr. Olivia Grant
+Date: 2025-11-08
+
+

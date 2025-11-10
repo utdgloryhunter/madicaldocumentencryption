@@ -1,0 +1,68 @@
+PATIENT MEDICAL RECORD
+================================
+
+Patient: Robert Johnson
+Age: 58 years
+Date of Birth: 1966-11-20
+Gender: Male
+
+VITAL SIGNS
+-----------
+Blood Pressure: 142/88 mmHg
+Heart Rate: 82 bpm
+Temperature: 98.8°F
+Respiratory Rate: 19 bpm
+Oxygen Saturation: 97%
+Weight: 92 kg
+Height: 178 cm
+
+MEDICATION COMPLIANCE
+---------------------
+Medication Adherence: 0.65
+Compliance: 65%
+
+SYMPTOM ASSESSMENT
+------------------
+Severity: 5
+Pain Level: 5
+Discomfort: Moderate
+
+LABORATORY RESULTS
+------------------
+Glucose: 105 mg/dL
+Total Cholesterol: 210 mg/dL
+HDL Cholesterol: 45 mg/dL
+LDL Cholesterol: 145 mg/dL
+Triglycerides: 195 mg/dL
+
+DIAGNOSIS
+---------
+Condition: Stage 2 Hypertension
+Status: Controlled
+
+CLINICAL NOTES
+--------------
+Patient with well-controlled hypertension on medication.
+Compliance could be improved. Occasional chest discomfort.
+Mild shortness of breath with exertion. Blood pressure 
+trending slightly elevated. Adherence to diet and exercise 
+is moderate.
+
+TREATMENT PLAN
+--------------
+1. Continue Lisinopril 10mg daily
+2. Improve medication compliance
+3. Increase physical activity
+4. Dietary modifications for cholesterol
+5. Follow-up in 3 months
+
+PROGNOSIS
+---------
+Good with improved compliance.
+
+Attending Physician: Dr. Michael Roberts
+Date: 2024-10-30
+
+
+
+

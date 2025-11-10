@@ -1,0 +1,64 @@
+PATIENT MEDICAL RECORD
+================================
+
+Patient: Anthony Rivera
+Age: 58 years
+Date of Birth: 1966-03-19
+Gender: Male
+
+VITAL SIGNS
+-----------
+Blood Pressure: 150/94 mmHg
+Heart Rate: 96 bpm
+Temperature: 99.3°F
+Respiratory Rate: 20 bpm
+Oxygen Saturation: 93%
+Weight: 84 kg
+Height: 175 cm
+
+MEDICATION COMPLIANCE
+---------------------
+Medication Adherence: 0.38
+Compliance: 38%
+
+SYMPTOM ASSESSMENT
+------------------
+Severity: 9
+Pain Level: 6
+Discomfort: Severe
+
+LABORATORY RESULTS
+------------------
+Glucose: 128 mg/dL
+Total Cholesterol: 240 mg/dL
+HDL Cholesterol: 38 mg/dL
+LDL Cholesterol: 156 mg/dL
+Triglycerides: 220 mg/dL
+
+DIAGNOSIS
+---------
+Condition: Acute ischemic stroke (left MCA territory)
+Primary Symptom: Right-sided weakness, aphasia
+Status: High risk
+
+CLINICAL NOTES
+--------------
+Onset of neurologic deficits 90 minutes prior to arrival.
+NIH Stroke Scale score 12. CT head shows no hemorrhage.
+Patient missed antiplatelet therapy for past week. Blood glucose mildly elevated.
+
+TREATMENT PLAN
+--------------
+1. Administer IV alteplase per stroke protocol (0.9 mg/kg).
+2. Consult neurointerventional team for potential thrombectomy.
+3. Strict blood pressure control targeting <140/90 mmHg post-thrombolysis.
+
+FOLLOW-UP
+---------
+Admit to stroke unit for close monitoring.
+Initiate speech and physical therapy evaluations within 24 hours.
+
+Attending Physician: Dr. Rajiv Desai
+Date: 2025-11-08
+
+

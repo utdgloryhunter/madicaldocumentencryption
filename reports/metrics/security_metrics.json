@@ -1,0 +1,35 @@
+{
+  "abe": {
+    "total_documents": 16,
+    "unique_policies": 3,
+    "policy_counts": {
+      "(Role:Doctor AND Department:Cardiology)": 1,
+      "((Role:Doctor AND (Department:Cardiology)) AND Hospital:HOSP001)": 4,
+      "(Role:Doctor AND Department:Cardiology AND Hospital:HOSP001)": 8
+    },
+    "access_counts": {
+      "granted": 7,
+      "denied": 3,
+      "analysis": 19
+    },
+    "upload_latency_seconds": {
+      "mean": 18.653806360671297,
+      "median": 18.580394290969707,
+      "runs": 3
+    },
+    "decrypt_latency_seconds": {
+      "mean": 0.11277600838802755,
+      "median": 0.10327716695610434,
+      "runs": 5
+    }
+  },
+  "he": {
+    "documents_with_encrypted_vitals": 6,
+    "heart_rate_values_count": 6,
+    "aggregation_latency_seconds": {
+      "mean": 0.4761715082800947,
+      "median": 0.4608754789805971,
+      "runs": 10
+    }
+  }
+}

@@ -1,0 +1,67 @@
+PATIENT MEDICAL RECORD
+================================
+
+Patient: John Doe
+Age: 45 years
+Date of Birth: 1979-03-15
+Gender: Male
+
+VITAL SIGNS
+-----------
+Blood Pressure: 145/95 mmHg
+Heart Rate: 88 bpm
+Temperature: 98.6°F
+Respiratory Rate: 18 bpm
+Oxygen Saturation: 98%
+Weight: 85 kg
+Height: 175 cm
+
+MEDICATION COMPLIANCE
+---------------------
+Medication Adherence: 0.6
+Compliance: 60%
+
+SYMPTOM ASSESSMENT
+------------------
+Severity: 8
+Pain Level: 8
+Discomfort: High
+
+LABORATORY RESULTS
+------------------
+Glucose: 95 mg/dL
+Total Cholesterol: 220 mg/dL
+HDL Cholesterol: 40 mg/dL
+LDL Cholesterol: 150 mg/dL
+Triglycerides: 180 mg/dL
+
+DIAGNOSIS
+---------
+Condition: Acute Myocardial Infarction
+Primary Symptom: Chest pain radiating to left arm
+Status: Active
+
+CLINICAL NOTES
+--------------
+Patient presents with acute onset of chest pain at rest. 
+Pain radiates to left arm and jaw. Associated with diaphoresis 
+and shortness of breath. EKG shows ST elevation in leads II, III, 
+and aVF. Troponin elevated.
+
+TREATMENT PLAN
+--------------
+1. Immediate cardiac catheterization
+2. Aspirin 325mg daily
+3. Clopidogrel 75mg daily
+4. Atorvastatin 80mg daily
+5. Metoprolol 25mg twice daily
+
+FOLLOW-UP
+---------
+Next appointment scheduled for 2 weeks.
+Contact cardiology if symptoms worsen.
+
+Attending Physician: Dr. Sarah Chen
+Date: 2024-10-30
+
+

@@ -1,0 +1,64 @@
+PATIENT MEDICAL RECORD
+================================
+
+Patient: Sophia Martinez
+Age: 29 years
+Date of Birth: 1996-05-08
+Gender: Female
+
+VITAL SIGNS
+-----------
+Blood Pressure: 112/70 mmHg
+Heart Rate: 78 bpm
+Temperature: 98.1°F
+Respiratory Rate: 16 bpm
+Oxygen Saturation: 99%
+Weight: 74 kg
+Height: 167 cm
+
+MEDICATION COMPLIANCE
+---------------------
+Medication Adherence: 0.9
+Compliance: 90%
+
+SYMPTOM ASSESSMENT
+------------------
+Severity: 3
+Pain Level: 2
+Discomfort: Mild
+
+LABORATORY RESULTS
+------------------
+Glucose: 96 mg/dL
+Total Cholesterol: 210 mg/dL
+HDL Cholesterol: 62 mg/dL
+LDL Cholesterol: 118 mg/dL
+Triglycerides: 160 mg/dL
+
+DIAGNOSIS
+---------
+Condition: 32-week gestation prenatal check
+Primary Symptom: Occasional back discomfort
+Status: Stable
+
+CLINICAL NOTES
+--------------
+Fetal heart tones 140 bpm, fundal height appropriate for gestational age.
+Patient taking prenatal vitamins consistently; no hypertension or edema.
+Glucose tolerance test normal. No contractions or bleeding reported.
+
+TREATMENT PLAN
+--------------
+1. Continue prenatal vitamins and iron supplementation.
+2. Encourage daily stretching and prenatal yoga for back support.
+3. Review labor precautions and birth plan next visit.
+
+FOLLOW-UP
+---------
+Next prenatal appointment scheduled in 2 weeks.
+Call obstetrics immediately for contractions <10 minutes apart or fluid leak.
+
+Attending Physician: Dr. Laura Kim
+Date: 2025-11-08
+
+

@@ -1,0 +1,125 @@
+PATIENT MEDICAL RECORD - COMPLETE TEMPLATE
+==========================================
+
+REQUIRED INFORMATION FOR AI RISK PREDICTION
+--------------------------------------------
+
+This template includes ALL vitals needed for accurate ML prediction.
+
+BASIC INFORMATION
+-----------------
+Patient: [Patient Name]
+Age: [Age] years
+Date of Birth: [YYYY-MM-DD]
+Gender: [Male/Female]
+
+VITAL SIGNS (REQUIRED)
+----------------------
+Blood Pressure: [Systolic]/[Diastolic] mmHg
+  Example: 145/95 mmHg
+
+Heart Rate: [Number] bpm
+  Example: 88 bpm
+
+Temperature: [Number]°F
+  Example: 98.6°F
+
+Respiratory Rate: [Number] bpm
+  Example: 18 bpm
+
+Oxygen Saturation: [Number]%
+  Example: 98%
+
+MEDICATION & SYMPTOMS (REQUIRED)
+---------------------------------
+Medication Adherence: [0.0-1.0]
+  Range: 0.0 to 1.0 (1.0 = 100% compliant)
+  Example: 0.6 (60% compliant)
+
+Severity: [Number]
+  Range: 1-10 (10 = most severe)
+  Example: 8
+
+OPTIONAL (But Recommended)
+--------------------------
+Weight: [Number] kg
+Height: [Number] cm
+
+Glucose: [Number] mg/dL
+Total Cholesterol: [Number] mg/dL
+HDL Cholesterol: [Number] mg/dL
+LDL Cholesterol: [Number] mg/dL
+
+==========================================
+EXAMPLE COMPLETE RECORD
+==========================================
+
+PATIENT MEDICAL RECORD
+================================
+
+Patient: John Doe
+Age: 45 years
+Date of Birth: 1979-03-15
+Gender: Male
+
+VITAL SIGNS
+-----------
+Blood Pressure: 145/95 mmHg
+Heart Rate: 88 bpm
+Temperature: 98.6°F
+Respiratory Rate: 18 bpm
+Oxygen Saturation: 98%
+
+MEDICATION COMPLIANCE
+---------------------
+Medication Adherence: 0.6
+Compliance: 60%
+
+SYMPTOM ASSESSMENT
+------------------
+Severity: 8
+Pain Level: Severe
+Discomfort: High
+
+ADDITIONAL INFORMATION (Optional)
+----------------------------------
+Weight: 85 kg
+Height: 175 cm
+Glucose: 95 mg/dL
+Total Cholesterol: 220 mg/dL
+HDL Cholesterol: 40 mg/dL
+LDL Cholesterol: 150 mg/dL
+
+DIAGNOSIS
+---------
+Condition: [Medical Condition]
+Status: Active
+
+CLINICAL NOTES
+--------------
+[Additional clinical information]
+
+==========================================
+IMPORTANT NOTES
+==========================================
+
+✓ Include ALL 8 required vitals for best accuracy:
+  1. Age
+  2. Blood Pressure (both systolic and diastolic)
+  3. Heart Rate
+  4. Temperature
+  5. Respiratory Rate
+  6. Oxygen Saturation
+  7. Medication Adherence
+  8. Symptom Severity
+
+✓ Use exact format examples above
+✓ Values can be in different units (system converts automatically)
+✓ Missing optional fields won't affect prediction
+✓ Missing required fields will result in 0.0 default values
+
+==========================================
+
+
+
+

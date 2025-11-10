@@ -1,0 +1,77 @@
+PATIENT MEDICAL RECORD
+================================
+
+Patient: Maria Garcia
+Age: 72 years
+Date of Birth: 1952-03-10
+Gender: Female
+
+VITAL SIGNS
+-----------
+Blood Pressure: 165/102 mmHg
+Heart Rate: 98 bpm
+Temperature: 99.8°F
+Respiratory Rate: 22 bpm
+Oxygen Saturation: 94%
+Weight: 78 kg
+Height: 162 cm
+
+MEDICATION COMPLIANCE
+---------------------
+Medication Adherence: 0.25
+Compliance: 25%
+
+SYMPTOM ASSESSMENT
+------------------
+Severity: 9
+Pain Level: 9
+Discomfort: Severe
+
+LABORATORY RESULTS
+------------------
+Glucose: 140 mg/dL
+Total Cholesterol: 285 mg/dL
+HDL Cholesterol: 38 mg/dL
+LDL Cholesterol: 205 mg/dL
+Triglycerides: 245 mg/dL
+
+DIAGNOSIS
+---------
+Condition: Uncontrolled Hypertension with Cardiovascular Risk
+Status: Acute
+
+CLINICAL NOTES
+--------------
+Patient presents with severe headache and chest pressure.
+Blood pressure significantly elevated. Poor medication 
+compliance noted. Shortness of breath at rest. Oxygen 
+saturation borderline. Patient reports missing medications 
+frequently. Family concerns about deterioration.
+
+EMERGENCY MEASURES
+------------------
+1. Immediate BP reduction protocol
+2. Cardiac monitoring
+3. Oxygen supplementation
+4. Reassess medication regimen
+5. Consider hospitalization
+
+TREATMENT PLAN
+--------------
+1. Emergency antihypertensive medications
+2. Dual antiplatelet therapy
+3. High-intensity statin therapy
+4. Patient education on compliance
+5. Close follow-up within 48 hours
+
+PROGNOSIS
+---------
+Guarded. Requires immediate intervention and 
+close monitoring. Risk of cardiovascular event is high.
+
+Attending Physician: Dr. Jennifer Lee
+Date: 2024-10-30
+
+
+
+

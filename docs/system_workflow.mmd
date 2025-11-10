@@ -1,0 +1,20 @@
+flowchart LR
+    U[Clinician] -->|Upload Clinical Note| P[Document Parser]
+    P -->|Extract vitals & text| S[CompleteSecureSystem]
+
+    subgraph Security Layers
+        S --> ABE[Attribute-Based Encryption\nPolicy = Role ∧ Department ∧ Hospital]
+        S --> HE[Paillier Homomorphic Encryption\n(Vital signs stay encrypted)]
+        S --> BC[Blockchain Audit Trail\n(Proof-of-Work log)]
+    end
+
+    ABE --> Storage[Encrypted Document Store]
+    HE --> Storage
+    BC --> Storage
+
+    Storage -->|Authorized user decrypts| ML[Random Forest Risk Model]
+    HE -->|Aggregates without decrypting| Chatbot[LangChain HE Chatbot]
+
+    ML --> UI[Streamlit AI Analytics]
+    Chatbot --> UI
+

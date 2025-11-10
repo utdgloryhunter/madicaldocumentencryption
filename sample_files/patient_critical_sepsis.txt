@@ -1,0 +1,64 @@
+PATIENT MEDICAL RECORD
+================================
+
+Patient: Hannah Greene
+Age: 61 years
+Date of Birth: 1963-06-17
+Gender: Female
+
+VITAL SIGNS
+-----------
+Blood Pressure: 98/56 mmHg
+Heart Rate: 122 bpm
+Temperature: 102.7°F
+Respiratory Rate: 28 bpm
+Oxygen Saturation: 88%
+Weight: 69 kg
+Height: 165 cm
+
+MEDICATION COMPLIANCE
+---------------------
+Medication Adherence: 0.28
+Compliance: 28%
+
+SYMPTOM ASSESSMENT
+------------------
+Severity: 10
+Pain Level: 7
+Discomfort: Severe
+
+LABORATORY RESULTS
+------------------
+Glucose: 142 mg/dL
+Total Cholesterol: 198 mg/dL
+HDL Cholesterol: 42 mg/dL
+LDL Cholesterol: 118 mg/dL
+Triglycerides: 175 mg/dL
+
+DIAGNOSIS
+---------
+Condition: Septic shock secondary to pneumonia
+Primary Symptom: High fever, confusion, hypotension
+Status: Critical
+
+CLINICAL NOTES
+--------------
+Patient presents with altered mental status and mottled skin.
+Lactate 4.2 mmol/L, procalcitonin elevated, WBC 19,000/mm³.
+Requires vasopressor support and mechanical ventilation consideration.
+
+TREATMENT PLAN
+--------------
+1. Initiate broad-spectrum IV antibiotics (piperacillin/tazobactam + vancomycin).
+2. Begin norepinephrine infusion targeting MAP > 65 mmHg.
+3. Administer 30 mL/kg crystalloid bolus; monitor urine output hourly.
+
+FOLLOW-UP
+---------
+Admit to ICU for continuous monitoring.
+Notify infectious disease and critical care teams immediately.
+
+Attending Physician: Dr. Priya Nair
+Date: 2025-11-08
+
+

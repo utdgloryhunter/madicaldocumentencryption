@@ -1,0 +1,64 @@
+PATIENT MEDICAL RECORD
+================================
+
+Patient: Margaret Lewis
+Age: 68 years
+Date of Birth: 1956-04-12
+Gender: Female
+
+VITAL SIGNS
+-----------
+Blood Pressure: 118/72 mmHg
+Heart Rate: 64 bpm
+Temperature: 97.9°F
+Respiratory Rate: 15 bpm
+Oxygen Saturation: 99%
+Weight: 63 kg
+Height: 162 cm
+
+MEDICATION COMPLIANCE
+---------------------
+Medication Adherence: 0.94
+Compliance: 94%
+
+SYMPTOM ASSESSMENT
+------------------
+Severity: 2
+Pain Level: 1
+Discomfort: Minimal
+
+LABORATORY RESULTS
+------------------
+Glucose: 92 mg/dL
+Total Cholesterol: 178 mg/dL
+HDL Cholesterol: 58 mg/dL
+LDL Cholesterol: 102 mg/dL
+Triglycerides: 120 mg/dL
+
+DIAGNOSIS
+---------
+Condition: Routine geriatric wellness visit
+Primary Symptom: N/A
+Status: Stable
+
+CLINICAL NOTES
+--------------
+Patient is active, walks daily, and maintains a balanced diet.
+Denies chest pain, shortness of breath, dizziness, or palpitations.
+Recent vaccinations up to date. Bone density scan scheduled next month.
+
+TREATMENT PLAN
+--------------
+1. Continue current lifestyle and exercise routine.
+2. Maintain blood pressure log at home.
+3. Reassess lipid profile in 6 months.
+
+FOLLOW-UP
+---------
+Next appointment scheduled for 6 months.
+Call primary care if new symptoms arise.
+
+Attending Physician: Dr. Emma Patel
+Date: 2025-11-08
+
+

@@ -1,0 +1,64 @@
+PATIENT MEDICAL RECORD
+================================
+
+Patient: Daniel Brooks
+Age: 41 years
+Date of Birth: 1983-12-03
+Gender: Male
+
+VITAL SIGNS
+-----------
+Blood Pressure: 122/76 mmHg
+Heart Rate: 86 bpm
+Temperature: 99.0°F
+Respiratory Rate: 18 bpm
+Oxygen Saturation: 97%
+Weight: 82 kg
+Height: 180 cm
+
+MEDICATION COMPLIANCE
+---------------------
+Medication Adherence: 0.75
+Compliance: 75%
+
+SYMPTOM ASSESSMENT
+------------------
+Severity: 4
+Pain Level: 5
+Discomfort: Moderate
+
+LABORATORY RESULTS
+------------------
+Glucose: 108 mg/dL
+Total Cholesterol: 198 mg/dL
+HDL Cholesterol: 48 mg/dL
+LDL Cholesterol: 120 mg/dL
+Triglycerides: 165 mg/dL
+
+DIAGNOSIS
+---------
+Condition: Postoperative day 2 following laparoscopic cholecystectomy
+Primary Symptom: Incisional soreness
+Status: Recovering
+
+CLINICAL NOTES
+--------------
+Incisions clean and dry with minimal serous drainage.
+No nausea or vomiting; tolerating regular diet.
+Patient ambulating with assistance; encouraged incentive spirometry.
+
+TREATMENT PLAN
+--------------
+1. Continue acetaminophen 1 g every 8 hours as needed for pain.
+2. Encourage ambulation three times daily to prevent DVT.
+3. Schedule follow-up wound check in surgical clinic.
+
+FOLLOW-UP
+---------
+Next appointment scheduled for 1 week.
+Return sooner for fever >101°F, increasing redness, or purulent drainage.
+
+Attending Physician: Dr. Kevin Shah
+Date: 2025-11-08
+
+

@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  abe-service:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: hospital-abe-demo
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./abe_service:/app/abe_service
+      - ./abe_library:/app/abe_library
+    stdin_open: true
+    tty: true
+
+
